@@ -2,9 +2,6 @@
 
 A structured collection of Python study material: topic-by-topic Jupyter notebooks, hands-on assignments, and short Python Tutor code-tracing exercises. It was built while learning the language from the ground up, so the notebooks and assignments are meant to be read in order and run interactively.
 
-
-## About This Repository
-
 ## What's Inside
 
 | Folder | Contents |
@@ -73,8 +70,6 @@ Python/
 
 
 > The `-out` files are the expected results of the read/write examples; they are useful for comparing your output.
-## Topics Covered
-
 
 ---
 
@@ -161,8 +156,6 @@ python3 pythontutor-problems/pythontutor-01.py
 
 
 ### 3. Work on an assignment
-## How to Use This Repository
-
 
 ```bash
 cd Assignments/assignment3-square-root-newton
@@ -192,6 +185,19 @@ python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 python3 -m pip install notebook matplotlib pytest
 ```
+
+---
+
+## How to Use This Repository
+
+1. Start with the introductory notebooks.
+2. Follow the notebooks in numerical order where possible.
+3. Run the examples yourself and experiment by changing the code.
+4. Attempt the related assignments without looking at the reference solutions first.
+5. Use the Python Tutor problems to practise tracing code and building logic.
+6. Revisit topics and solve the exercises again to improve your understanding.
+
+---
 
 ## Note
 

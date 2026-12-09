@@ -161,7 +161,6 @@ python3 pythontutor-problems/pythontutor-01.py
 
 
 ### 3. Work on an assignment
-=======
 ## How to Use This Repository
 
 
@@ -171,8 +170,7 @@ python3 a03.py
 ```
 
 
-Fill in the code between the `#### YOUR CODE ... ####` markers, then run or test.
-=======
+
 ## Learning Goals
 
 
@@ -183,19 +181,19 @@ Fill in the code between the `#### YOUR CODE ... ####` markers, then run or test
 cd jupyter-notebook
 pytest -q
 ```
-=======
+
 ## Contributions
 
 
 ### 5. (Optional) Virtual environment
 
-<<<<<<< HEAD
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 python3 -m pip install notebook matplotlib pytest
 ```
-=======
+
 ## Note
 
 Some assignment folders include instructor/reference files and automated tests. Use them responsibly for learning and follow the rules of your course or institution.

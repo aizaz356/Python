@@ -171,18 +171,17 @@ python3 a03.py
 
 
 
-## Learning Goals
 
 
 ### 4. Run the tests
 
-<<<<<<< HEAD
+
 ```bash
 cd jupyter-notebook
 pytest -q
 ```
 
-## Contributions
+
 
 
 ### 5. (Optional) Virtual environment

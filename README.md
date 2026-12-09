@@ -2,7 +2,11 @@
 
 A structured collection of Python study material: topic-by-topic Jupyter notebooks, hands-on assignments, and short Python Tutor code-tracing exercises. It was built while learning the language from the ground up, so the notebooks and assignments are meant to be read in order and run interactively.
 
+<<<<<<< HEAD
 ---
+=======
+## About This Repository
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ## 📌 What's Inside
 
@@ -15,7 +19,7 @@ A structured collection of Python study material: topic-by-topic Jupyter noteboo
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 Python/
@@ -70,7 +74,11 @@ Python/
     └── dummy-out.txt
 ```
 
+<<<<<<< HEAD
 > The `-out` files are the expected results of the read/write examples; they are useful for comparing your output.
+=======
+## Topics Covered
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ---
 
@@ -97,7 +105,7 @@ Python/
 
 ---
 
-## 🧩 Assignments
+## Assignments
 
 Each assignment folder generally follows the same layout:
 
@@ -122,7 +130,7 @@ Each assignment folder generally follows the same layout:
 
 ---
 
-## 🛠️ Requirements
+## Requirements
 
 - **Python 3** (3.8+ recommended)
 - **Jupyter Notebook / JupyterLab** for the `.ipynb` files
@@ -138,7 +146,7 @@ python3 -m pip install notebook matplotlib pytest
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Open the notebooks
 
@@ -155,29 +163,47 @@ Then open the `jupyter-notebook/` folder and start with `01_getting_started.ipyn
 python3 pythontutor-problems/pythontutor-01.py
 ```
 
+<<<<<<< HEAD
 ### 3. Work on an assignment
+=======
+## How to Use This Repository
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ```bash
 cd Assignments/assignment3-square-root-newton
 python3 a03.py
 ```
 
+<<<<<<< HEAD
 Fill in the code between the `#### YOUR CODE ... ####` markers, then run or test.
+=======
+## Learning Goals
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ### 4. Run the tests
 
+<<<<<<< HEAD
 ```bash
 cd jupyter-notebook
 pytest -q
 ```
+=======
+## Contributions
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ### 5. (Optional) Virtual environment
 
+<<<<<<< HEAD
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 python3 -m pip install notebook matplotlib pytest
 ```
+=======
+## Note
+
+Some assignment folders include instructor/reference files and automated tests. Use them responsibly for learning and follow the rules of your course or institution.
+>>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
 ---
 

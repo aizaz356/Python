@@ -3,7 +3,6 @@
 A structured collection of Python study material: topic-by-topic Jupyter notebooks, hands-on assignments, and short Python Tutor code-tracing exercises. It was built while learning the language from the ground up, so the notebooks and assignments are meant to be read in order and run interactively.
 
 
-=======
 ## About This Repository
 
 ## What's Inside

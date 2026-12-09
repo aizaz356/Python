@@ -1,34 +1,36 @@
 # Python Learning Repository
 
-A collection of Python learning materials, practice programs, Jupyter notebooks, and programming assignments. This repository is organized to help beginners learn Python step by step and strengthen problem-solving skills through hands-on practice.
+A structured collection of Python study material: topic-by-topic Jupyter notebooks, hands-on assignments, and short Python Tutor code-tracing exercises. It was built while learning the language from the ground up, so the notebooks and assignments are meant to be read in order and run interactively.
 
-## 📌 About This Repository
+---
 
-This repository contains three main learning resources:
+## 📌 What's Inside
 
-- **Jupyter Notebooks** — topic-wise notes and examples covering Python fundamentals and intermediate concepts.
-- **Assignments** — practical programming tasks covering functions, problem-solving, lists, dictionaries, files, and more.
-- **Python Tutor Problems** — small Python programs for logic building and code-tracing practice.
+| Folder | Contents |
+| --- | --- |
+| `jupyter-notebook/` | 19 lesson notebooks from "Getting Started" through classes, file handling, logging, plotting and linked lists, plus supporting `.py` modules and tests |
+| `Assignments/` | 11 assignment folders (a01–a10 and e01) with student templates, instructor reference solutions, task descriptions and autograder tests |
+| `pythontutor-problems/` | 24 small programs (`pythontutor-01.py` … `pythontutor-24.py`) for step-by-step code tracing on [Python Tutor](https://pythontutor.com/) |
+| `res/` | Sample data files used by the file-handling notebooks and assignments |
 
-It is intended as a learning and practice repository. The examples and assignments can be used for revision, experimentation, and improving programming fundamentals.
+---
 
 ## 📂 Repository Structure
 
 ```
-Python--master/
-│
+Python/
 ├── Assignments/
-│   ├── assignment1-autograder-test/
-│   ├── assignment2-defining-functions/
-│   ├── assignment3-square-root-newton/
-│   ├── assignment4-nuces-grades/
+│   ├── assignment1-autograder-test/          # a01.py, assignment-01.py, tests
+│   ├── assignment2-defining-functions/       # a02.py, instructor/student versions
+│   ├── assignment3-square-root-newton/       # Newton's method square root
+│   ├── assignment4-nuces-grades/             # grade calculation with .md briefs
 │   ├── assignment5-primes-and-factors/
 │   ├── assignment6-primes-part-ii/
 │   ├── assignment7-Nuces-grades-with-Lists/
 │   ├── assignment8-lists-students/
 │   ├── assignment9-dicts/
-│   ├── assignment10-files/
-│   └── e01-diag-sum-spiral/
+│   ├── assignment10-files/                   # line_count, character_count, move_lines
+│   └── e01-diag-sum-spiral/                  # get_diag_sum(n)
 │
 ├── jupyter-notebook/
 │   ├── 01_getting_started.ipynb
@@ -50,148 +52,155 @@ Python--master/
 │   ├── 13_plotting_intro.ipynb
 │   ├── 14_list_mutability.ipynb
 │   ├── 15__linked_lists.ipynb
-│   └── supporting .py files and tests
+│   ├── 16_logging.py                         # logging example (script, not notebook)
+│   ├── basicmath.py                          # div() and bubble-sort helper
+│   ├── debug_sqrt.py                         # debugging walkthrough
+│   ├── test_basic.py / test_logging.py       # pytest-style tests
+│   └── __pycache__/                          # generated, safe to delete
 │
 ├── pythontutor-problems/
 │   ├── pythontutor-01.py
-│   ├── pythontutor-02.py
 │   ├── ...
 │   └── pythontutor-24.py
 │
-├── res/
-│   ├── datafile.csv
-│   ├── datafile-out.csv
-│   ├── dummy.txt
-│   └── dummy-out.txt
-│
-└── README.md
+└── res/
+    ├── datafile.csv
+    ├── datafile-out.csv
+    ├── dummy.txt
+    └── dummy-out.txt
 ```
 
-## 📚 Topics Covered
+> The `-out` files are the expected results of the read/write examples; they are useful for comparing your output.
 
-The notebooks and exercises cover the following topics:
+---
 
-| Topic | What you'll practice |
-| --- | --- |
-| Getting Started | Python environment, syntax, and first programs |
-| Variables \& Library Functions | Variables, values, built-in functions, and expressions |
-| Functions | Defining, calling, and using functions |
-| Compound Statements | Conditional logic and structured statements |
-| Repetition | Loops and repeated execution |
-| Sequences | Working with sequence data |
-| Dictionaries | Key-value data and dictionary operations |
-| File Handling | Reading from and writing to files |
-| Exception Handling | Handling runtime errors with exceptions |
-| Higher-Order Functions | Working with functions as values |
-| Classes | Introduction to object-oriented programming |
-| String Formatting | Formatting and presenting strings |
-| Plotting | Introduction to plotting |
-| List Mutability | Understanding mutable objects and references |
-| Linked Lists | Introduction to linked-list data structures |
+## 📚 Notebook Topics
+
+| # | Notebook | Topic |
+| --- | --- | --- |
+| 01 | `01_getting_started.ipynb` | Running Python, first expressions |
+| 02 | `02_library_functions_variables.ipynb` | Variables, built-in/library functions |
+| 03 | `03_functions.ipynb`, `03_functions_part_II.ipynb` | Defining and calling functions |
+| 04 | `04_compound_statements.ipynb`, `04_compund_statements_part_II.ipynb` | `if`/`elif`/`else`, nested conditions |
+| 05 | `05_repetition.ipynb` | `while` and `for` loops |
+| 06 | `06_sequences.ipynb`, `06_sequences_part_II.ipynb` | Strings, lists, tuples, slicing |
+| 07 | `07__dictionaries.ipynb` | Key–value data and dictionary operations |
+| 08 | `08_file_handling.ipynb`, `08_file_handling_part_II.ipynb` | Reading/writing files with `res/` data |
+| 09 | `09_excetion_handling.ipynb` | `try`/`except` and runtime errors |
+| 10 | `10_high_level_functions.ipynb` | Functions as arguments, `map`/`filter`/`sorted` |
+| 11 | `11_classes.ipynb` | Introduction to classes and objects |
+| 12 | `12_string_formatting.ipynb` | `%`, `.format()`, f-strings |
+| 13 | `13_plotting_intro.ipynb` | First plots (requires `matplotlib`) |
+| 14 | `14_list_mutability.ipynb` | Aliasing, copying and mutable objects |
+| 15 | `15__linked_lists.ipynb` | Building linked lists with objects |
+| 16 | `16_logging.py` | Using the `logging` module (plain script) |
+
+---
 
 ## 🧩 Assignments
 
-The `Assignments/` directory contains exercises on:
+Each assignment folder generally follows the same layout:
 
-- Autograder-based introductory practice
-- Defining and using functions
-- Square-root calculation using the Newton method
-- NUces grade calculations
-- Prime numbers and factors
-- Prime-number problems (Part II)
-- Lists and student records
-- Dictionaries
-- File handling
-- Diagonal sum and spiral-related problem solving
+- `aNN.py` — your working file with `#### YOUR CODE GOES HERE ####` markers
+- `assignment-NN-student.py` / `.md` — the task template or written brief
+- `assignment-NN-instructor.py` — reference solution
+- `test_*.py` — optional autograder tests (assignment 1)
 
-Assignment folders may contain student versions, instructor/reference versions, task descriptions, and test files. Check each folder for its specific instructions before starting.
+| # | Folder | Focus |
+| --- | --- | --- |
+| 01 | `assignment1-autograder-test` | Autograder workflow and basic function completion |
+| 02 | `assignment2-defining-functions` | Writing and returning values from functions |
+| 03 | `assignment3-square-root-newton` | Square root via Newton's method |
+| 04 | `assignment4-nuces-grades` | Grade computation (with `.md` brief) |
+| 05 | `assignment5-primes-and-factors` | Primality and factorisation |
+| 06 | `assignment6-primes-part-ii` | Extended prime-number problems |
+| 07 | `assignment7-Nuces-grades-with-Lists` | Grade reports using lists |
+| 08 | `assignment8-lists-students` | Student records stored in lists |
+| 09 | `assignment9-dicts` | Same data modelled with dictionaries |
+| 10 | `assignment10-files` | `line_count`, `character_count`, `move_lines` over files |
+| e01 | `e01-diag-sum-spiral` | `get_diag_sum(n)` — diagonal sum of a number spiral |
+
+---
 
 ## 🛠️ Requirements
 
-- Python 3
-- Jupyter Notebook or JupyterLab (for `.ipynb` notebooks)
-- A code editor such as Visual Studio Code (optional)
+- **Python 3** (3.8+ recommended)
+- **Jupyter Notebook / JupyterLab** for the `.ipynb` files
+- **matplotlib** only for `13_plotting_intro.ipynb`
+- **pytest** (optional) to run the test files in `jupyter-notebook/`
+- Any editor — VS Code, JupyterLab, or a terminal
+
+Install the optional extras:
+
+```bash
+python3 -m pip install notebook matplotlib pytest
+```
+
+---
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+### 1. Open the notebooks
 
-```
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
-```
-
-Replace the URL with your actual GitHub repository URL.
-
-### 2. (Optional) Create a virtual environment
-
-```
-python3 -m venv .venv
-```
-
-Activate it on Linux/macOS:
-
-```
-source .venv/bin/activate
-```
-
-On Windows:
-
-```
-.venv\Scripts\activate
-```
-
-### 3. Install Jupyter
-
-```
-python3 -m pip install notebook
-```
-
-### 4. Launch Jupyter Notebook
-
-```
+```bash
+cd Documents/Python
 jupyter notebook
 ```
 
-Open the `jupyter-notebook/` folder in the Jupyter interface and select a notebook to start learning.
+Then open the `jupyter-notebook/` folder and start with `01_getting_started.ipynb`.
 
-### 5. Run a Python file
+### 2. Run a script
 
-From the repository directory, run a script using:
-
-```
-python3 path/to/file.py
-```
-
-For example:
-
-```
+```bash
 python3 pythontutor-problems/pythontutor-01.py
 ```
 
-## 💡 How to Use This Repository
+### 3. Work on an assignment
 
-1. Start with the introductory notebooks.
-2. Follow the notebooks in numerical order where possible.
-3. Run the examples yourself and experiment by changing the code.
-4. Attempt the related assignments without looking at reference solutions first.
-5. Use the Python Tutor problems to practice tracing code and building logic.
-6. Revisit topics and solve the exercises again to improve your understanding.
+```bash
+cd Assignments/assignment3-square-root-newton
+python3 a03.py
+```
 
-## 🎯 Learning Goals
+Fill in the code between the `#### YOUR CODE ... ####` markers, then run or test.
 
-- Build a strong foundation in Python programming.
-- Understand core programming concepts through examples.
-- Improve logical thinking and problem-solving.
-- Practice functions, data structures, files, and object-oriented programming.
-- Gain confidence by writing and running Python code independently.
+### 4. Run the tests
 
-## 🤝 Contributions
+```bash
+cd jupyter-notebook
+pytest -q
+```
 
-This is a learning repository. Suggestions, corrections, and improvements are welcome. You can open an issue or submit a pull request with a clear description of your changes.
+### 5. (Optional) Virtual environment
 
-## 📄 Note
-
-Some assignment folders include instructor/reference files and automated tests. Use them responsibly for learning and follow the rules of your course or institution.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python3 -m pip install notebook matplotlib pytest
+```
 
 ---
+
+## 💡 Suggested Study Order
+
+1. Notebooks **01 → 16**, in numerical order.
+2. After each notebook, re-type the examples instead of copying them.
+3. Do the matching assignment without opening the instructor file.
+4. Use `pythontutor-problems/` to practise tracing execution line by line.
+5. Return to earlier assignments later and solve them again from scratch.
+
+---
+
+## ⚠️ Notes
+
+- **Student vs instructor files:** `*-instructor.py` contains reference solutions. Try the student version first, then compare.
+- **Intentional template bugs:** e.g. `a10.py` calls `line_count('.', eassy.txt)` with an undefined name — that is a placeholder to fix as part of the exercise.
+- **Artifacts:** `__pycache__/` and `.ipynb_checkpoints/` are generated automatically and can be deleted.
+- **Spelling in filenames:** `09_excetion_handling.ipynb` and `04_compund_statements_part_II.ipynb` keep their original names; rename them if you prefer, but update any references.
+- **Plagiarism / course rules:** these are course assignments. Use the solutions to learn, and follow your institution's academic-integrity policy.
+
+---
+
+## 📄 License
+
+No license is specified. This is personal study material — free to use for learning.

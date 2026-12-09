@@ -2,7 +2,7 @@
 
 A collection of Python learning materials, practice programs, Jupyter notebooks, and programming assignments. This repository is organized to help beginners learn Python step by step and strengthen problem-solving skills through hands-on practice.
 
-## 📌 About This Repository
+## About This Repository
 
 This repository contains three main learning resources:
 
@@ -12,7 +12,7 @@ This repository contains three main learning resources:
 
 It is intended as a learning and practice repository. The examples and assignments can be used for revision, experimentation, and improving programming fundamentals.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 Python--master/
@@ -67,7 +67,7 @@ Python--master/
 └── README.md
 ```
 
-## 📚 Topics Covered
+## Topics Covered
 
 The notebooks and exercises cover the following topics:
 
@@ -89,7 +89,7 @@ The notebooks and exercises cover the following topics:
 | List Mutability | Understanding mutable objects and references |
 | Linked Lists | Introduction to linked-list data structures |
 
-## 🧩 Assignments
+## Assignments
 
 The `Assignments/` directory contains exercises on:
 
@@ -106,13 +106,13 @@ The `Assignments/` directory contains exercises on:
 
 Assignment folders may contain student versions, instructor/reference versions, task descriptions, and test files. Check each folder for its specific instructions before starting.
 
-## 🛠️ Requirements
+## Requirements
 
 - Python 3
 - Jupyter Notebook or JupyterLab (for `.ipynb` notebooks)
 - A code editor such as Visual Studio Code (optional)
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -169,7 +169,7 @@ For example:
 python3 pythontutor-problems/pythontutor-01.py
 ```
 
-## 💡 How to Use This Repository
+## How to Use This Repository
 
 1. Start with the introductory notebooks.
 2. Follow the notebooks in numerical order where possible.
@@ -178,7 +178,7 @@ python3 pythontutor-problems/pythontutor-01.py
 5. Use the Python Tutor problems to practice tracing code and building logic.
 6. Revisit topics and solve the exercises again to improve your understanding.
 
-## 🎯 Learning Goals
+## Learning Goals
 
 - Build a strong foundation in Python programming.
 - Understand core programming concepts through examples.
@@ -186,11 +186,11 @@ python3 pythontutor-problems/pythontutor-01.py
 - Practice functions, data structures, files, and object-oriented programming.
 - Gain confidence by writing and running Python code independently.
 
-## 🤝 Contributions
+## Contributions
 
 This is a learning repository. Suggestions, corrections, and improvements are welcome. You can open an issue or submit a pull request with a clear description of your changes.
 
-## 📄 Note
+## Note
 
 Some assignment folders include instructor/reference files and automated tests. Use them responsibly for learning and follow the rules of your course or institution.
 

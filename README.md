@@ -2,13 +2,11 @@
 
 A structured collection of Python study material: topic-by-topic Jupyter notebooks, hands-on assignments, and short Python Tutor code-tracing exercises. It was built while learning the language from the ground up, so the notebooks and assignments are meant to be read in order and run interactively.
 
-<<<<<<< HEAD
----
+
 =======
 ## About This Repository
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
 
-## 📌 What's Inside
+## What's Inside
 
 | Folder | Contents |
 | --- | --- |
@@ -74,15 +72,15 @@ Python/
     └── dummy-out.txt
 ```
 
-<<<<<<< HEAD
+
 > The `-out` files are the expected results of the read/write examples; they are useful for comparing your output.
 =======
 ## Topics Covered
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
+
 
 ---
 
-## 📚 Notebook Topics
+## Notebook Topics
 
 | # | Notebook | Topic |
 | --- | --- | --- |
@@ -163,22 +161,22 @@ Then open the `jupyter-notebook/` folder and start with `01_getting_started.ipyn
 python3 pythontutor-problems/pythontutor-01.py
 ```
 
-<<<<<<< HEAD
+
 ### 3. Work on an assignment
 =======
 ## How to Use This Repository
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
+
 
 ```bash
 cd Assignments/assignment3-square-root-newton
 python3 a03.py
 ```
 
-<<<<<<< HEAD
+
 Fill in the code between the `#### YOUR CODE ... ####` markers, then run or test.
 =======
 ## Learning Goals
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
+
 
 ### 4. Run the tests
 
@@ -189,7 +187,7 @@ pytest -q
 ```
 =======
 ## Contributions
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
+
 
 ### 5. (Optional) Virtual environment
 
@@ -203,11 +201,11 @@ python3 -m pip install notebook matplotlib pytest
 ## Note
 
 Some assignment folders include instructor/reference files and automated tests. Use them responsibly for learning and follow the rules of your course or institution.
->>>>>>> 054d0008d71a4c65a70d29c914fe2a2101de76f7
+
 
 ---
 
-## 💡 Suggested Study Order
+## Suggested Study Order
 
 1. Notebooks **01 → 16**, in numerical order.
 2. After each notebook, re-type the examples instead of copying them.
@@ -217,7 +215,7 @@ Some assignment folders include instructor/reference files and automated tests. 
 
 ---
 
-## ⚠️ Notes
+## Notes
 
 - **Student vs instructor files:** `*-instructor.py` contains reference solutions. Try the student version first, then compare.
 - **Intentional template bugs:** e.g. `a10.py` calls `line_count('.', eassy.txt)` with an undefined name — that is a placeholder to fix as part of the exercise.
@@ -227,6 +225,6 @@ Some assignment folders include instructor/reference files and automated tests. 
 
 ---
 
-## 📄 License
+## License
 
 No license is specified. This is personal study material — free to use for learning.

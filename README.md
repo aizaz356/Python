@@ -73,7 +73,6 @@ Python/
 
 
 > The `-out` files are the expected results of the read/write examples; they are useful for comparing your output.
-=======
 ## Topics Covered
 
 
